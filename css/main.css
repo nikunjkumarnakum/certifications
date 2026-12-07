@@ -33,6 +33,7 @@ button:hover {
 }
 
 a {
+  display: block;
   color: #ffffff;
   font-size: 2em;
   margin-top: 2em;
